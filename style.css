@@ -1,0 +1,278 @@
+
+/* General Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #c9d1d9;
+
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+/* Main Heading */
+
+.basic-info {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.basic-info h1 {
+    color: #f0f6fc;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.basic-info p {
+    color: #8b949e;
+    font-size: 16px;
+}
+
+/* Search Form */
+
+#search-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+#search-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #c9d1d9;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+
+    background: #161b22;
+    color: #f0f6fc;
+
+    border: 1px solid #30363d;
+    border-radius: 8px;
+
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #58a6ff;
+}
+
+.search-box button {
+    padding: 14px 22px;
+
+    background: #238636;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #2ea043;
+}
+
+.search-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Error Message */
+
+#error-message {
+    max-width: 600px;
+    margin: 18px auto;
+    color: #f85149;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Profile Container */
+
+#profile-container {
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+/* Profile Card */
+
+.profile-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 16px;
+
+    padding: 30px;
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Profile Avatar */
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+    border: 3px solid #30363d;
+
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Profile Name */
+
+.profile-card h2 {
+    color: #f0f6fc;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+/* GitHub Username */
+
+.github-username {
+    color: #8b949e;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* Bio */
+
+.profile-bio {
+    color: #c9d1d9;
+    font-size: 15px;
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+/* Profile Statistics */
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.stat-item {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+
+    padding: 18px 8px;
+
+    transition: 0.2s;
+}
+
+.stat-item:hover {
+    border-color: #58a6ff;
+    transform: translateY(-3px);
+}
+
+.stat-item h3 {
+    color: #f0f6fc;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.stat-item p {
+    color: #8b949e;
+    font-size: 12px;
+}
+
+/* GitHub Profile Link */
+
+.profile-link {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    background: #238636;
+    color: white;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.profile-link:hover {
+    background: #2ea043;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 35px 15px;
+    }
+
+    .basic-info h1 {
+        font-size: 25px;
+    }
+
+    .search-box {
+        gap: 7px;
+    }
+
+    .search-box input {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .search-box button {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+
+    .profile-card {
+        padding: 22px 15px;
+    }
+
+    .profile-avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-stats {
+        gap: 7px;
+    }
+
+    .stat-item {
+        padding: 14px 4px;
+    }
+
+    .stat-item h3 {
+        font-size: 18px;
+    }
+
+    .stat-item p {
+        font-size: 10px;
+    }
+}
